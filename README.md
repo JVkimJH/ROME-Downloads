@@ -14,3 +14,5 @@ Windows에서 이전 ROME의 설정과 별점을 이어 쓰려면 기존 data �
 배포용 인증서 서명 및 Apple 공증 전입니다. 처음 실행할 때 운영체제에서 경고가 표시될 수 있습니다. 다운로드 출처와 파일명을 확인하세요.
 
 릴리스에 함께 있는 update.json은 앱이 자동으로 읽는 파일입니다. 따로 받을 필요가 없습니다.
+
+[LUME와 ROME 전체 다운로드 보기](https://github.com/JVkimJH/LUME-Downloads#readme)
